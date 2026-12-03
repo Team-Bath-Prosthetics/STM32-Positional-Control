@@ -6,6 +6,8 @@ This repository provides a starting point for developing embedded applications o
 
 The initial development platform is the **STM32F411RE on the NUCLEO-F411RE development board**.
 
+Shown in this video is the demonstration enabled by this code: https://www.youtube.com/watch?v=ucdARdAvHgM
+
 ## 1. Development Environment
 
 The following software is used:
